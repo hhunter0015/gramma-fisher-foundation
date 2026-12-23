@@ -11,7 +11,9 @@
       })
       .then(function (data) {
         root.innerHTML = "";
+        const skip = Number(root.getAttribute("data-skip-opening") || 0);
         data.pages.forEach(function (page) {
+          if (page.page <= skip) return;
           const article = document.createElement("article");
           article.className = "scrap-page";
           article.id = "page-" + page.page;

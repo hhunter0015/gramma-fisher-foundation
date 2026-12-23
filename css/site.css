@@ -356,3 +356,6 @@ h3 {
     max-height: calc(100vh - 16rem);
   }
 }
+
+.production-list li { margin: 0.35rem 0; }
+.production-list span { color: inherit; }
