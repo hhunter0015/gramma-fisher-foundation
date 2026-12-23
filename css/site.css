@@ -1,0 +1,358 @@
+:root {
+  --paper: #f4efe6;
+  --paper-deep: #e7dfd2;
+  --ink: #1d1914;
+  --ink-soft: #4a433a;
+  --rule: #c9bba8;
+  --burgundy: #6d2a32;
+  --burgundy-deep: #4e1d24;
+  --card: #fbf8f3;
+  --shadow: 0 10px 30px rgba(40, 28, 18, 0.12);
+  --serif: "Libre Baskerville", "Palatino Linotype", Palatino, "Times New Roman", serif;
+  --sans: "Source Sans 3", "Segoe UI", sans-serif;
+}
+
+* { box-sizing: border-box; }
+
+html { scroll-behavior: auto; }
+
+body {
+  margin: 0;
+  color: var(--ink);
+  background:
+    radial-gradient(circle at top, rgba(255,255,255,0.55), transparent 28rem),
+    var(--paper);
+  font-family: var(--sans);
+  font-size: 1.125rem;
+  line-height: 1.65;
+}
+
+img { max-width: 100%; height: auto; }
+
+a { color: var(--burgundy-deep); }
+
+a:hover { color: var(--burgundy); }
+
+.skip {
+  position: absolute;
+  left: -999px;
+  top: 0;
+}
+
+.skip:focus {
+  left: 1rem;
+  top: 1rem;
+  background: white;
+  padding: 0.4rem 0.7rem;
+  z-index: 20;
+}
+
+.draft-banner {
+  background: var(--burgundy-deep);
+  color: #f8f1e8;
+  text-align: center;
+  padding: 0.55rem 1rem;
+  font-size: 0.95rem;
+  letter-spacing: 0.02em;
+}
+
+.site-header {
+  border-bottom: 1px solid var(--rule);
+  background: #f4efe6;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+.header-inner,
+.wrap {
+  width: min(1080px, calc(100% - 2rem));
+  margin: 0 auto;
+}
+
+.header-inner {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  align-items: center;
+  padding: 0.9rem 0;
+}
+
+.brand {
+  text-decoration: none;
+  color: var(--ink);
+}
+
+.brand strong {
+  display: block;
+  font-family: var(--serif);
+  font-size: 1.15rem;
+  font-weight: 700;
+}
+
+.brand span {
+  display: block;
+  color: var(--ink-soft);
+  font-size: 0.88rem;
+}
+
+nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem 0.9rem;
+  justify-content: flex-end;
+}
+
+nav a {
+  text-decoration: none;
+  font-size: 0.95rem;
+  color: var(--ink-soft);
+}
+
+nav a[aria-current="page"] {
+  color: var(--burgundy-deep);
+  border-bottom: 1px solid var(--burgundy);
+}
+
+.hero {
+  padding: 2.6rem 0 1.4rem;
+}
+
+.kicker {
+  margin: 0 0 0.4rem;
+  color: var(--burgundy);
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  font-size: 0.78rem;
+  font-weight: 600;
+}
+
+h1, h2, h3 {
+  font-family: var(--serif);
+  line-height: 1.25;
+  font-weight: 700;
+}
+
+h1 {
+  font-size: clamp(2rem, 4vw, 3.1rem);
+  margin: 0 0 0.8rem;
+}
+
+h2 {
+  font-size: 1.7rem;
+  margin: 2.2rem 0 0.7rem;
+}
+
+h3 {
+  font-size: 1.2rem;
+  margin: 1.4rem 0 0.4rem;
+}
+
+.lede {
+  font-size: 1.22rem;
+  max-width: 42rem;
+}
+
+.note, .source-line {
+  color: var(--ink-soft);
+  font-size: 0.98rem;
+}
+
+.source-line { margin-top: 0.4rem; }
+
+.figure {
+  margin: 1.4rem 0 1.8rem;
+  background: var(--card);
+  border: 1px solid var(--rule);
+  box-shadow: var(--shadow);
+  padding: 0.7rem;
+}
+
+.figure img {
+  display: block;
+  width: 100%;
+  background: #ddd4c6;
+}
+
+.figure figcaption {
+  padding: 0.7rem 0.3rem 0.2rem;
+  color: var(--ink-soft);
+  font-size: 0.95rem;
+}
+
+.two {
+  display: grid;
+  grid-template-columns: 1.1fr 0.9fr;
+  gap: 1.4rem;
+  align-items: start;
+}
+
+.panel {
+  background: var(--card);
+  border: 1px solid var(--rule);
+  padding: 1rem 1.1rem;
+}
+
+.panel ul, .prose ul { padding-left: 1.2rem; }
+
+.quote {
+  margin: 1.2rem 0;
+  padding: 0.2rem 0 0.2rem 1rem;
+  border-left: 3px solid var(--burgundy);
+  font-family: var(--serif);
+  font-size: 1.05rem;
+}
+
+.scrapbook-toolbar {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  align-items: end;
+  margin: 1rem 0 1.2rem;
+}
+
+.page-jump {
+  display: flex;
+  gap: 0.4rem;
+  align-items: center;
+}
+
+.page-jump input {
+  width: 4.5rem;
+  padding: 0.35rem 0.45rem;
+  border: 1px solid var(--rule);
+  background: white;
+  font: inherit;
+}
+
+.page-jump button,
+.lightbox button,
+.source-open {
+  font: inherit;
+  border: 1px solid var(--burgundy);
+  background: var(--burgundy);
+  color: white;
+  padding: 0.35rem 0.7rem;
+  cursor: pointer;
+}
+
+.scrap-page {
+  margin: 0 0 2.4rem;
+  background: var(--card);
+  border: 1px solid var(--rule);
+  box-shadow: var(--shadow);
+  scroll-margin-top: 7.5rem;
+}
+
+.scrap-page header {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 0.75rem 1rem 0.2rem;
+  color: var(--ink-soft);
+  font-size: 0.92rem;
+}
+
+.scrap-page button.photo {
+  display: block;
+  width: 100%;
+  padding: 0.4rem 0.8rem 0.2rem;
+  border: 0;
+  background: transparent;
+  cursor: zoom-in;
+}
+
+.scrap-page img {
+  display: block;
+  width: 100%;
+  height: auto;
+  background: #d9d0c3;
+}
+
+.scrap-page p {
+  margin: 0;
+  padding: 0.7rem 1rem 1rem;
+}
+
+.lightbox {
+  position: fixed;
+  inset: 0;
+  background: #100c0a;
+  display: none;
+  z-index: 30;
+  color: #f7f1e8;
+}
+
+.lightbox.open { display: grid; grid-template-rows: auto 1fr auto; }
+
+.lightbox-bar,
+.lightbox-foot {
+  display: flex;
+  justify-content: space-between;
+  gap: 0.8rem;
+  align-items: center;
+  padding: 0.7rem 1rem;
+  background: #181411;
+}
+
+.lightbox-stage {
+  overflow: auto;
+  display: grid;
+  place-items: center;
+  padding: 0.5rem;
+  min-height: 0;
+}
+
+.lightbox-stage img {
+  max-width: min(1600px, 100%);
+  max-height: calc(100vh - 13.5rem);
+  width: auto;
+  height: auto;
+  object-fit: contain;
+  background: #111;
+}
+
+.lightbox.actual .lightbox-stage {
+  place-items: start center;
+}
+
+.lightbox.actual .lightbox-stage img {
+  width: auto;
+  height: auto;
+  max-width: none;
+  max-height: none;
+}
+
+.site-footer {
+  margin-top: 3rem;
+  border-top: 1px solid var(--rule);
+  padding: 1.4rem 0 2rem;
+  color: var(--ink-soft);
+  font-size: 0.95rem;
+}
+
+.later {
+  border-top: 1px dashed var(--rule);
+  margin-top: 2rem;
+  padding-top: 0.4rem;
+}
+
+@media (max-width: 800px) {
+  .header-inner, .two, .scrapbook-toolbar { display: block; }
+  nav { justify-content: flex-start; margin-top: 0.6rem; }
+  .page-jump { margin-top: 0.6rem; }
+  body { font-size: 1.05rem; }
+  .lightbox-foot {
+    flex-wrap: wrap;
+  }
+  .lightbox-foot p {
+    order: 3;
+    flex: 1 0 100%;
+    margin: 0.35rem 0 0;
+    font-size: 0.92rem;
+    line-height: 1.35;
+  }
+  .lightbox-stage img {
+    max-height: calc(100vh - 16rem);
+  }
+}

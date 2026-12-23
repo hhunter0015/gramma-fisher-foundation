@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Scrapbook · Gramma Fisher Foundation</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/site.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <div class="draft-banner">Draft for review. Facts on this site come from the materials supplied for this draft.</div>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="index.html">
+        <strong>Gramma Fisher Foundation</strong>
+        <span>Bill Fisher and the founding of the foundation</span>
+      </a>
+      <nav aria-label="Primary">
+        <a href="index.html">Bill Fisher</a>
+        <a href="edna.html">Edna and the foundation</a>
+        <a href="scrapbook.html" aria-current="page">Scrapbook</a>
+        <a href="sources.html">Sources</a>
+        <a href="notes.html">Draft notes</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="wrap">
+    <section class="hero">
+      <p class="kicker">The opera productions</p>
+      <h1>The scrapbook, in order</h1>
+      <p class="lede">These 106 photographs are the scrapbook pages, shown in filename order. The images are the web-sized copies supplied for this draft. They are not cropped or altered. Select a page to open it larger, then use Actual size if the print is still hard to read.</p>
+      <p>Program pages often carry a credit to the Gramma Fisher Foundation. Two early examples are the Metropolitan Opera <em>Manon</em> of October 17, 1963, and the February 3, 1965 double bill of <em>Don Juan</em> and <em>Salome</em>. The first stage photograph in the book is credited on the print to Louis Melancon, Metropolitan Opera House, New York. A fuller note on Melancon can be added later.</p>
+      <p class="note">Captions name a work, company, or date only when the photographed page or a caption card in the photograph supports that reading. Stage photographs without a printed caption are left as stage photographs. Uncertain signature readings are marked tentative.</p>
+    </section>
+
+    <div class="scrapbook-toolbar">
+      <p class="note">Pages follow the scrapbook from the handwritten tribute through the later programs and stage photographs.</p>
+      <form class="page-jump" data-jump>
+        <label for="page-number">Go to page</label>
+        <input id="page-number" name="page" type="number" min="1" max="106" value="1">
+        <button type="submit">Go</button>
+      </form>
+    </div>
+
+    <div data-scrapbook>
+      <p>Loading the scrapbook…</p>
+      <noscript>
+        <p>The gallery needs JavaScript to load the page list. The photographs themselves are in the site’s scrapbook folder, in filename order.</p>
+      </noscript>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">Scrapbook photographs are shown large enough to read, with a larger view for each page.</div>
+  </footer>
+
+  <div class="lightbox" data-lightbox role="dialog" aria-modal="true" aria-label="Larger scrapbook page">
+    <div class="lightbox-bar">
+      <span data-lightbox-status></span>
+      <div>
+        <button type="button" data-zoom>Actual size</button>
+        <button type="button" data-close>Close</button>
+      </div>
+    </div>
+    <div class="lightbox-stage"><img alt=""></div>
+    <div class="lightbox-foot">
+      <button type="button" data-prev>Previous</button>
+      <p data-lightbox-caption></p>
+      <button type="button" data-next>Next</button>
+    </div>
+  </div>
+  <script src="content/scrapbook-data.js"></script>
+  <script src="js/site.js"></script>
+</body>
+</html>
