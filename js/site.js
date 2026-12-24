@@ -19,7 +19,7 @@
           article.id = "page-" + page.page;
 
           const header = document.createElement("header");
-          header.innerHTML = "<span>Page " + page.page + " of " + data.pages.length + "</span><span>" + page.file + "</span>";
+          header.innerHTML = "<span>" + page.file + "</span>";
 
           const button = document.createElement("button");
           button.type = "button";
@@ -88,9 +88,7 @@
       image.src = img.currentSrc || img.src;
       image.alt = img.alt;
       caption.textContent = button.getAttribute("data-caption") || img.alt || "";
-      status.textContent = buttons.length > 1
-        ? "Page " + (index + 1) + " of " + buttons.length
-        : "Source image";
+      status.textContent = "";
       lightbox.classList.add("open");
       lightbox.classList.toggle("actual", actual);
       document.body.style.overflow = "hidden";
