@@ -43,6 +43,12 @@
           const caption = document.createElement("p");
           caption.textContent = page.caption;
 
+          if (page.section) {
+            const sectionHeading = document.createElement("h2");
+            sectionHeading.className = "scrap-section";
+            sectionHeading.textContent = page.section;
+            root.appendChild(sectionHeading);
+          }
           article.appendChild(header);
           article.appendChild(button);
           article.appendChild(caption);
